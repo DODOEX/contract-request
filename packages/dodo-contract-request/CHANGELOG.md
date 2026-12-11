@@ -1,3 +1,11 @@
+# [@dodoex/dodo-contract-request-v1.35.0-alpha.4](https://github.com/DODOEX/contract-request/compare/@dodoex/dodo-contract-request-v1.35.0-alpha.3...@dodoex/dodo-contract-request-v1.35.0-alpha.4) (2026-12-11)
+
+
+### Features
+
+* replace cp template ([b62eff1](https://github.com/DODOEX/contract-request/commit/b62eff189236d015602c67a1d65e95e58667e544))
+* update pharos DODOV2Proxy02 and DODOSellHelper addresses ([914992b](https://github.com/DODOEX/contract-request/commit/914992b30609b479bd2aa5988f0116d9d93b7938))
+
 # [@dodoex/dodo-contract-request-v1.34.0](https://github.com/DODOEX/contract-request/compare/@dodoex/dodo-contract-request-v1.33.0...@dodoex/dodo-contract-request-v1.34.0) (2026-02-05)
 
 
