@@ -21,6 +21,7 @@ export async function fetchABI(
     case 80084:
       apiUrl =
         'https://api.routescan.io/v2/network/testnet/evm/80084/etherscan/api';
+      break;
     case 80094:
       apiUrl = 'https://api.berascan.com/api';
       break;
