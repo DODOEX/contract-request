@@ -1,3 +1,10 @@
+# [@dodoex/dodo-contract-request-v1.36.0](https://github.com/DODOEX/contract-request/compare/@dodoex/dodo-contract-request-v1.35.0...@dodoex/dodo-contract-request-v1.36.0) (2026-12-14)
+
+
+### Features
+
+* update DODOV2Proxy02 and DODOSellHelper addresses on eth/bsc/polygon/arbitrum/base/avalanche ([75293e7](https://github.com/DODOEX/contract-request/commit/75293e726d6daa169d65841ec51cb445cc934d43))
+
 # [@dodoex/dodo-contract-request-v1.35.0](https://github.com/DODOEX/contract-request/compare/@dodoex/dodo-contract-request-v1.34.0...@dodoex/dodo-contract-request-v1.35.0) (2026-12-11)
 
 
