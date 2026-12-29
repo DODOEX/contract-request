@@ -1,3 +1,10 @@
+# [@dodoex/dodo-contract-request-v1.37.0](https://github.com/DODOEX/contract-request/compare/@dodoex/dodo-contract-request-v1.36.0...@dodoex/dodo-contract-request-v1.37.0) (2026-12-29)
+
+
+### Features
+
+* update DODOV2Proxy02 and DODOSellHelper addresses on optimism ([f01155f](https://github.com/DODOEX/contract-request/commit/f01155fda7c49f2f203e1f7e0914340c9b5a05e6))
+
 # [@dodoex/dodo-contract-request-v1.36.0](https://github.com/DODOEX/contract-request/compare/@dodoex/dodo-contract-request-v1.35.0...@dodoex/dodo-contract-request-v1.36.0) (2026-12-14)
 
 
